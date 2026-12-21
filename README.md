@@ -1,32 +1,39 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**HimadriNag/HimadriNag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://himadri-portfolio.vercel.app">
+  <img src="assets/banner.gif" width="100%" alt="Himadri Nag: ECE at NIT Calicut. Embedded systems, machine learning research and full-stack web development. Click to open my 3D portfolio.">
+</a>
 
-Here are some ideas to get you started:
+<p>Electronics &amp; Communication Engineering student at <b>NIT Calicut</b>, working across<br>
+<b>embedded systems &amp; hardware</b>, <b>machine learning &amp; deep learning research</b> and <b>full-stack web development</b>.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
 
+<img src="assets/stats.svg" width="100%" alt="My GitHub stats: commits, pull requests, open-source pull requests merged, issues opened and repositories contributed to. Updated daily.">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/himadri.13?igsh=MXJiamgxdWw5N3Qwcw==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/himadri-nag-7b8582339) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:himadrinag92@gmail.com) 
+<br><br>
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=HimadriNag&theme=transparent&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=HimadriNag&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HimadriNag&theme=transparent&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<a href="https://github.com/HimadriNag/explainable-pd-voice-screening"><img src="assets/cards/explainable-pd-voice-screening.svg" width="49%" alt="Explainable PD Voice Screening"></a>
+<a href="https://github.com/HimadriNag/Multi-Sensor-Digital-Oscilloscope"><img src="assets/cards/Multi-Sensor-Digital-Oscilloscope.svg" width="49%" alt="Multi-Sensor Digital Oscilloscope"></a>
+<a href="https://github.com/HimadriNag/Motion-Control-Game"><img src="assets/cards/Motion-Control-Game.svg" width="49%" alt="Motion Control Game"></a>
+<a href="https://github.com/HimadriNag/Chat-App"><img src="assets/cards/Chat-App.svg" width="49%" alt="Real-time Chat App"></a>
+<a href="https://github.com/HimadriNag/NoteStack"><img src="assets/cards/NoteStack.svg" width="49%" alt="NoteStack"></a>
+<a href="https://github.com/HimadriNag/Telegram_Reminder_Bot"><img src="assets/cards/Telegram_Reminder_Bot.svg" width="49%" alt="Telegram Reminder Bot"></a>
+<a href="https://github.com/HimadriNag/Spam_Email_Predictor"><img src="assets/cards/Spam_Email_Predictor.svg" width="49%" alt="Spam Email Predictor"></a>
+<a href="https://github.com/HimadriNag/Embedded-System-Projects"><img src="assets/cards/Embedded-System-Projects.svg" width="49%" alt="Embedded System Projects"></a>
 
----
-[![](https://visitcount.itsvg.in/api?id=HimadriNag&icon=0&color=0)](https://visitcount.itsvg.in)
+<br><br>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="assets/skills.svg" width="100%" alt="Skills. Embedded: C, Embedded C, Assembly, ESP32, ARM Cortex-M, Zephyr RTOS, 8051, Arduino, I2C, SPI, UART. Software: C++, C, JavaScript, Python, HTML, CSS, Tailwind CSS, React, Node.js, Express, MongoDB, Socket.io, REST APIs, JWT auth. Machine learning: Python, NumPy, Pandas, scikit-learn, TensorFlow, regression, classification, neural networks, deep learning, SHAP, Matplotlib, Jupyter, TinyML. Tools: Git, GitHub, Docker, Linux, MATLAB, LaTeX, QEMU, Vercel.">
+
+<br><br>
+
+<a href="https://himadri-portfolio.vercel.app"><img src="assets/btn-portfolio.svg" height="54" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/himadri-nag-7b8582339/"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn"></a>
+<a href="mailto:himadrinag92@gmail.com"><img src="assets/btn-email.svg" height="54" alt="Email me: himadrinag92@gmail.com"></a>
+
+<br><br>
+
+<sub>3D models in the banner: "Astronaut" by Jungle Jim · "Our Milky Way Galaxy"</sub>
+
+</div>
